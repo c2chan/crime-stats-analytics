@@ -71,3 +71,4 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 ## License
 
 This project is released under the MIT License. See [LICENSE](LICENSE) for details.
+Setup for Module 5 practice
